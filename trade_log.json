@@ -334,5 +334,37 @@
     "date_closed": null,
     "exit_price": null,
     "pnl": null
+  },
+  {
+    "ticker": "MARICO.NS",
+    "sector": "FMCG",
+    "setup": "Trend Pullback",
+    "score": 86.6,
+    "date_added": "2026-12-02",
+    "entry": 930.13,
+    "stop": 890.29,
+    "target": 1017.78,
+    "qty": 22,
+    "capital_deployed": 20462.86,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
+  },
+  {
+    "ticker": "BAJFINANCE.NS",
+    "sector": "Banking & Financials",
+    "setup": "Trend Pullback",
+    "score": 81.8,
+    "date_added": "2026-12-02",
+    "entry": 1086.1,
+    "stop": 1058.17,
+    "target": 1147.55,
+    "qty": 19,
+    "capital_deployed": 20635.9,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
