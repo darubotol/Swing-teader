@@ -218,10 +218,10 @@
     "target": 2558.44,
     "qty": 5,
     "capital_deployed": 10034.5,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "EXPIRED",
+    "date_closed": "2026-12-03",
+    "exit_price": 2053.9,
+    "pnl": 235.0
   },
   {
     "ticker": "MPHASIS.NS",
