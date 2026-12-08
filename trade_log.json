@@ -266,10 +266,10 @@
     "target": 4048.8,
     "qty": 3,
     "capital_deployed": 9463.29,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "EXPIRED",
+    "date_closed": "2026-12-08",
+    "exit_price": NaN,
+    "pnl": NaN
   },
   {
     "ticker": "HCLTECH.NS",
