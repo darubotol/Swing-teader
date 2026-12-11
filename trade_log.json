@@ -314,10 +314,10 @@
     "target": 6055.5,
     "qty": 2,
     "capital_deployed": 9038.84,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "EXPIRED",
+    "date_closed": "2026-12-10",
+    "exit_price": 4320.0,
+    "pnl": -398.84
   },
   {
     "ticker": "DRREDDY.NS",
@@ -366,5 +366,21 @@
     "date_closed": "2026-12-04",
     "exit_price": 1058.17,
     "pnl": -530.67
+  },
+  {
+    "ticker": "ICICIBANK.NS",
+    "sector": "Banking & Financials",
+    "setup": "Trend Pullback",
+    "score": 79.3,
+    "date_added": "2026-12-11",
+    "entry": 1668.3,
+    "stop": 1587.71,
+    "target": 1845.6,
+    "qty": 12,
+    "capital_deployed": 20019.6,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
