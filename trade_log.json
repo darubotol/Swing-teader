@@ -382,5 +382,21 @@
     "date_closed": null,
     "exit_price": null,
     "pnl": null
+  },
+  {
+    "ticker": "INFY.NS",
+    "sector": "IT",
+    "setup": "Trend Pullback",
+    "score": 80.6,
+    "date_added": "2026-12-15",
+    "entry": 1187.71,
+    "stop": 1137.98,
+    "target": 1297.12,
+    "qty": 17,
+    "capital_deployed": 20191.07,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
