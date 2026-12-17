@@ -430,5 +430,37 @@
     "date_closed": null,
     "exit_price": null,
     "pnl": null
+  },
+  {
+    "ticker": "EICHERMOT.NS",
+    "sector": "Auto",
+    "setup": "Trend Pullback",
+    "score": 82.8,
+    "date_added": "2026-12-17",
+    "entry": 8397.78,
+    "stop": 7999.27,
+    "target": 9274.5,
+    "qty": 2,
+    "capital_deployed": 16795.56,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
+  },
+  {
+    "ticker": "LUPIN.NS",
+    "sector": "Pharma & Healthcare",
+    "setup": "Breakout",
+    "score": 82.0,
+    "date_added": "2026-12-17",
+    "entry": 2171.39,
+    "stop": 1956.4,
+    "target": 2644.37,
+    "qty": 6,
+    "capital_deployed": 13028.34,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
