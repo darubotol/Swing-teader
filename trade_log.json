@@ -410,10 +410,10 @@
     "target": 2835.14,
     "qty": 8,
     "capital_deployed": 20831.68,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "STOP_HIT",
+    "date_closed": "2026-12-17",
+    "exit_price": 2498.88,
+    "pnl": -840.64
   },
   {
     "ticker": "HDFCBANK.NS",
