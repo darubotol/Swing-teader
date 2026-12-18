@@ -462,5 +462,21 @@
     "date_closed": null,
     "exit_price": null,
     "pnl": null
+  },
+  {
+    "ticker": "HCLTECH.NS",
+    "sector": "IT",
+    "setup": "Trend Pullback",
+    "score": 86.6,
+    "date_added": "2026-12-18",
+    "entry": 1453.33,
+    "stop": 1424.36,
+    "target": 1517.06,
+    "qty": 14,
+    "capital_deployed": 20346.62,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
