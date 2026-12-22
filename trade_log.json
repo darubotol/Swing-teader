@@ -478,5 +478,37 @@
     "date_closed": "2026-12-22",
     "exit_price": 1424.36,
     "pnl": -405.58
+  },
+  {
+    "ticker": "CIPLA.NS",
+    "sector": "Pharma & Healthcare",
+    "setup": "Trend Pullback",
+    "score": 87.8,
+    "date_added": "2026-12-22",
+    "entry": 1520.97,
+    "stop": 1450.41,
+    "target": 1676.2,
+    "qty": 13,
+    "capital_deployed": 19772.61,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
+  },
+  {
+    "ticker": "HCLTECH.NS",
+    "sector": "IT",
+    "setup": "Trend Pullback",
+    "score": 86.6,
+    "date_added": "2026-12-22",
+    "entry": 1450.32,
+    "stop": 1433.44,
+    "target": 1487.46,
+    "qty": 14,
+    "capital_deployed": 20304.48,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
