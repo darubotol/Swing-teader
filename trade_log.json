@@ -330,10 +330,10 @@
     "target": 1506.13,
     "qty": 15,
     "capital_deployed": 20805.0,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "STOP_HIT",
+    "date_closed": "2026-12-21",
+    "exit_price": 1332.85,
+    "pnl": -812.25
   },
   {
     "ticker": "MARICO.NS",
@@ -474,9 +474,9 @@
     "target": 1517.06,
     "qty": 14,
     "capital_deployed": 20346.62,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "STOP_HIT",
+    "date_closed": "2026-12-22",
+    "exit_price": 1424.36,
+    "pnl": -405.58
   }
 ]
