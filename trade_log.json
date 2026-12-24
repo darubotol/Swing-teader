@@ -510,5 +510,37 @@
     "date_closed": "2026-12-23",
     "exit_price": 1433.44,
     "pnl": -236.32
+  },
+  {
+    "ticker": "AUROPHARMA.NS",
+    "sector": "Pharma & Healthcare",
+    "setup": "Trend Pullback",
+    "score": 87.8,
+    "date_added": "2026-12-24",
+    "entry": 1938.14,
+    "stop": 1847.45,
+    "target": 2137.66,
+    "qty": 10,
+    "capital_deployed": 19381.4,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
+  },
+  {
+    "ticker": "ABB.NS",
+    "sector": "Capital Goods & Infra",
+    "setup": "Trend Pullback",
+    "score": 86.6,
+    "date_added": "2026-12-24",
+    "entry": 7607.85,
+    "stop": 7243.28,
+    "target": 8409.9,
+    "qty": 2,
+    "capital_deployed": 15215.7,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
   }
 ]
