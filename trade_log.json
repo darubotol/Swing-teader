@@ -426,10 +426,10 @@
     "target": 966.07,
     "qty": 23,
     "capital_deployed": 20150.53,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "STOP_HIT",
+    "date_closed": "2026-12-30",
+    "exit_price": 835.22,
+    "pnl": -940.47
   },
   {
     "ticker": "EICHERMOT.NS",
