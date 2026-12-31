@@ -346,10 +346,10 @@
     "target": 1017.78,
     "qty": 22,
     "capital_deployed": 20462.86,
-    "status": "OPEN",
-    "date_closed": null,
-    "exit_price": null,
-    "pnl": null
+    "status": "EXPIRED",
+    "date_closed": "2026-12-31",
+    "exit_price": 937.05,
+    "pnl": 152.24
   },
   {
     "ticker": "BAJFINANCE.NS",
@@ -554,6 +554,22 @@
     "target": 10211.56,
     "qty": 2,
     "capital_deployed": 19014.6,
+    "status": "OPEN",
+    "date_closed": null,
+    "exit_price": null,
+    "pnl": null
+  },
+  {
+    "ticker": "COFORGE.NS",
+    "sector": "IT",
+    "setup": "Trend Pullback",
+    "score": 86.6,
+    "date_added": "2026-12-31",
+    "entry": 2301.45,
+    "stop": 2196.0,
+    "target": 2533.44,
+    "qty": 9,
+    "capital_deployed": 20713.05,
     "status": "OPEN",
     "date_closed": null,
     "exit_price": null,
